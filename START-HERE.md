@@ -27,9 +27,11 @@ Warm, witty orange-tabby child-psychologist. 1-second recognizable: **round spec
 
 ---
 
-## Positioning guardrails (non-negotiable — research-backed)
+## Positioning guardrails (research-backed)
 
-1. **Compassion, never blame.** "You were hurt too; you did your best; here's how to give them better." (Disarms a defensive audience.)
+> ⚠️ **Under revision (2026-07-05).** Moving OFF "compassion-first / soft" toward an **authority-led founder POV** — bold, opinionated, willing to say the uncomfortable truth (*"optimize for authority, not likability; a founder makes you slightly uncomfortable, and that discomfort builds trust"*). Warmth is no longer the spine. **The guardrail that SURVIVES the shift:** indict the *pattern/culture* ("you inherited a broken script" = authority), never the *parent* personally ("you're the problem" = torches the wallet-holder). Next step: define Billu's standing **contrarian thesis** on Indian parenting before the bible is finalized. See [craft.md](craft.md) → *Authority > likability*.
+
+1. **Authority over likability.** A bold, contrarian point of view on Indian parenting; the uncomfortable truth said with certainty. (Replaces "compassion, never blame." Bold — but the target is the pattern, never the parent.)
 2. **EQ→IQ Trojan horse.** Sell the emotional work via the academic payoff — the wedge that makes ambitious Indian parents actually listen.
 3. **Desi language, not therapy jargon.** Translate "inner child / trauma" into relatable Hindi-English.
 4. **Hopeful + evidence-based.** The cycle is breakable. Stay non-diagnostic; never imply we replace professional help.
@@ -62,20 +64,9 @@ Top-right = viewer has *never heard it* **and** can *use it today*, delivered th
 
 ## Hook framework (every video)
 
-First 3 seconds = ~80% of completion. The 4.4M-view creators layer a **TRIPLE hook** in the first 3s — copy this:
-- **Written** — text overlay on frame 1
-- **Verbal** — keyword-first spoken line (10–14 words)
-- **Visual** — a pattern-interrupt (Billu doing something arresting / a striking real B-roll cut / a graphic)
+The full system — triple hook (written + verbal + visual), the 3-line trinity, the **MAES middle**, the archetypes, and the run-every-hook checklist — is canonical in **[hooks.md](hooks.md)**. Don't duplicate it here; run every script's open through that checklist.
 
-Always deliver on the promise.
-
-Four archetypes:
-1. **Mistake-warning** — "the one line that quietly damages your child"
-2. **Contrarian** — "praising 'good marks' is backfiring"
-3. **POV / callout** — "if you say 'don't cry' to your child, watch this"
-4. **Stakes + curiosity** — "what yelling does to a 4-yr-old's brain, in 8 seconds"
-
-Rule: hook *names the mistake* (stops scroll) → video *flips to compassion within 3s* (disarms). Provocative hook, kind payoff.
+Rule of thumb: hook *names the mistake* (stops scroll) → video *reframes with authority within 3s* — indict the **pattern**, not the parent. Provocative hook, useful payoff.
 
 ---
 
