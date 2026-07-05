@@ -1,0 +1,17 @@
+# Captured third-party content — keep the folders, not the contents.
+sourcing/inbox/*
+sourcing/vetted/*
+sourcing/scripted/*
+sourcing/**/media/
+!sourcing/inbox/.gitkeep
+!sourcing/vetted/.gitkeep
+!sourcing/scripted/.gitkeep
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

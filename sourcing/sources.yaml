@@ -1,0 +1,48 @@
+# Sourcing config for capture.py — hand-edit this to steer what gets captured.
+#
+# NOTE: the lists below are SEEDS/placeholders. Verify each source exists and is
+# the right fit before relying on it — capture.py skips anything it can't read.
+
+# Substack publications. Any public Substack has an RSS feed at <publication>/feed.
+# Replace these with real parenting/psychology publications you want to watch.
+substack:
+  # - https://examplepublication.substack.com/feed
+  # - https://anotherparentingnewsletter.substack.com/feed
+
+# Subreddits. Either "r/Name" (defaults to hot) or {sub: Name, sort: hot|top|new}.
+# NOTE (2026-07-05): Reddit now returns 403 to unauthenticated scripted access
+# (verified from two networks), so capture.py can't pull it. For now Reddit is
+# captured MANUALLY via the logged-in browser (see the skill's capture.md), same
+# as X. Left commented so the script doesn't waste calls; re-enable only after
+# wiring Reddit OAuth. The subs below are seeds from START-HERE.md — verify first.
+reddit:
+  # - r/Parenting
+  # - r/toddlers
+  # - { sub: IndianParents, sort: hot }
+  # - { sub: Mommit, sort: hot }
+
+# X handles / search URLs — NOT used by capture.py (no clean programmatic route).
+# The capture.md skill workflow opens these in your logged-in browser and
+# screenshots matching posts. Listed here so there's one source of truth.
+x:
+  # - https://x.com/search?q=parenting%20toddler%20guilt&f=live
+  # - https://x.com/some_parenting_account
+
+# Layer-0 filters (cheap, deterministic — not quality judgement).
+keywords:            # a post must contain at least one of these to be captured
+  - kid
+  - child
+  - toddler
+  - son
+  - daughter
+  - parent
+  - mom
+  - dad
+  - tantrum
+  - discipline
+  - school
+  - marks
+  - beta
+min_length: 200      # characters of body text; shorter posts are skipped
+max_age_days: 30     # ignore posts older than this
+reddit_limit: 25     # posts pulled per subreddit per run

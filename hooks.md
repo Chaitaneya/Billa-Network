@@ -71,6 +71,21 @@ Every video's insight must be **NON-OBVIOUS + HIGHLY TACTICAL** (usable today), 
 
 ---
 
+## The middle — after the hook, don't go flat (MAES)
+
+The hook stops the scroll; the **middle** is where most videos die. Framework (from the "triangle of yaps"): after the **T/T** (Thought/Topic = our hook), run **MAES** before the payoff.
+
+**M-A-E-S — Metaphor · Analogy · Example · Story.** Take the belief you just contradicted and make it *felt*, not just stated.
+
+> 🔑 **Billu can't use Story / Example-from-life** (fictional cat, no lived experience — same constraint that closes the "Results" super-hook above). So our MAES collapses to **Metaphor + Analogy + the research-as-example.** That's a feature, not a limit: a sharp metaphor does the emotional work a human creator's personal anecdote would.
+
+- ❌ flat: "yelling spikes cortisol and impairs the developing prefrontal cortex."
+- ✅ metaphor: "your kid's brain has a smoke alarm. Yelling never teaches it the difference between burnt toast and a house fire — so it screams at both, for years."
+
+Then close on **A/N (Application / Next step):** the one thing to do tonight (= Step 6 of the react skeleton). Never end on the idea — end on the instruction.
+
+---
+
 ## Checklist — run every hook through this
 - [ ] Line 1 contradicts a common **parent** belief?
 - [ ] Curiosity created in the first 2 seconds?

@@ -7,6 +7,16 @@ Reverse-engineered from top yap creators. **North-star for our niche-adjacent ex
 ## Tonality (reconfirmed by the winners — "soft/calm" retired)
 **Bold + high-energy + opinionated DELIVERY** (Rob the Bank, Simridhi, thatindianchick) × **warm + compassionate + evidence-based SUBSTANCE** (theconsideratemomma) × dry wit. Say the hard thing with confidence; hold them with warmth.
 
+## Authority > likability (founder, not influencer)
+An **influencer** optimizes for attention/relatability and has an *audience*; a **founder** has a *point of view* — names what's broken, says what others won't, makes you slightly uncomfortable. **That discomfort builds trust, and trust converts to clients.** For Billu:
+- He needs a **contrarian standing thesis** on Indian parenting; each video's "I believe" ladders up to it. Define it before finalizing the bible.
+- **Borrowed authority, not dominance.** Billu is a fictional cat with no track record — his authority routes through *the science* ("Harvard's 75-yr study says…"), not swagger. An animated character sells *authority-through-knowledge* far better than *authority-through-dominance* — dominance from a cartoon reads as costume. This is the one register the medium fights hardest; don't lead with it.
+
+## Match the emotional frame to the BUYER (not a gender template)
+The real, usable mechanic: emotional framing must fit the *audience*. The "men = dominance / women = safety + permission" split is audience-specific — and our buyer (SoBo mothers, high-WTP) sits in the **permission-to-act** column, not the callout column.
+- **Views ≠ buyers.** Callout/dominance content is a rage-engagement engine, and rage traffic is the worst-converting there is. Our metric is saves/DMs/clients — not the guru's "11M views." Don't inherit his metric.
+- The move: bold *authority* about the **pattern** + genuine belief in **her capacity to change it**. Uncomfortable about the script she inherited; encouraging about her power to rewrite it.
+
 ## Yap delivery rules (Tom Boyd — from analysing 84 yap videos)
 - **Start mid-thought** — no "hey guys, today…" setup. Jump straight in.
 - **Feel seen OR help see** — every video does one; our react-to-post does *both* (compassion = seen → science = see).
